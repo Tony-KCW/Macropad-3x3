@@ -1,0 +1,31 @@
+Reference,Value,Description,Footprint / Package,Quantity
+U1,RP2040,Raspberry Pi RP2040 Microcontroller,QFN-56 (7x7mm),1
+U2,ER-OLEDM0.91-12x-I2C,"0.91"" 128x32 I2C OLED Display Module",4-Pin Header / OLED Module,1
+U3,W25Q128JVS,128Mbit (16MB) QSPI NOR Flash Memory,SOIC-8 (208mil),1
+U4,USBLC6-2SC6,USB 2.0 ESD Protection IC,SOT-23-6,1
+U5,AP2112K-3.3,3.3V 600mA LDO Voltage Regulator,SOT-23-5,1
+U6,DS3231M,I2C Real-Time Clock (RTC) IC,SOIC-8 / SOIC-16,1
+Y1,12MHz,12 MHz Crystal Oscillator,SMD 3225 (3.2x2.5mm),1
+J1,USB_C_Receptacle_USB2.0_16P,USB Type-C 16-Pin Receptacle,USB-C 16P SMD,1
+RV1,R_Potentiometer,45mm Linear Slide Potentiometer (10K),Slide Potentiometer THT,1
+BT1,Battery,CR1220 3V Coin Cell Battery + Holder,CR1220 SMD Holder,1
+S1-S10,SW_Push,Mechanical Keyswitches + Kailh Hot-Swap Sockets,Kailh MX Hot-Swap,10
+D11-D20,SK6812MINI-E,Reverse-Mount Addressable RGB LEDs,SK6812 MINI-E (3.2x2.8mm),10
+SW1-SW2,SW_Push,Tactile Push Buttons (BOOTSEL & RESET),SMD Tactile Switch,2
+C1,0.1uF,Ceramic Decoupling Capacitor (Flash),C_1206,1
+C4-C9,0.1uF,Ceramic Decoupling Capacitors (RP2040 IOVDD),C_1206,6
+C10,100nF,Ceramic Decoupling Capacitor (RTC),C_1206,1
+C11-C12,20pF,Ceramic Crystal Load Capacitors,C_1206,2
+C13,0.1uF,Ceramic Decoupling Capacitor (RP2040 DVDD),C_1206,1
+C14,1uF,Ceramic Capacitor (RP2040 VREG_VIN),C_1206,1
+C15,4.7uF,Ceramic Output Capacitor (3.3V LDO),C_1206,1
+C16,0.1uF,Ceramic Decoupling Capacitor (VBUS / ESD),C_1206,1
+R1,330,LED Data Line Series Resistor (330 Ohm),R_1206,1
+R3,10K,Flash CS Pull-Up Resistor (10 kOhm),R_1206,1
+R4,1K,BOOTSEL Series Resistor (1 kOhm),R_1206,1
+R5-R6,5.1K,USB-C CC1/CC2 Pull-Down Resistors (5.1 kOhm),R_1206,2
+R11-R12,4.7K,RTC I2C Pull-Up Resistors (4.7 kOhm),R_1206,2
+R13,1K,Crystal XOUT Damping Resistor (1 kOhm),R_1206,1
+R14-R15,27,USB D+/D- Series Resistors (27 Ohm),R_1206,2
+H7-H12,MountingHole_Pad,M2 Screws & Brass Standoffs (Hardware),M2 Mounting Hole,6
+PCB,Custom 2-Layer PCB,3x3 + 1 Macropad Custom PCB (FR4),Custom PCB,1
