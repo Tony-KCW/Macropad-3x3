@@ -20,7 +20,7 @@ See [`bom.csv`](bom.csv) for the full component list, values, packages, and quan
 
 ## Development Log
 
-See [`jourunal.md`](JOURNAL.md) for dated build progress and Lapse screen capture records.
+See [`jorunal.md`](JOURNAL.md) for dated build progress and Lapse screen capture records.
 
 ## License
 
