@@ -20,12 +20,13 @@ See [`bom.csv`](bom.csv) for the full component list, values, packages, and quan
 
 ## Development Log
 
-See [``](JOURNAL.md) for dated build progress and Lapse screen capture records.
+See [`jorunal.md`](JOURNAL.md) for dated build progress and Lapse screen capture records.
 
 ##Photos
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e0ee6d97-04dd-4d67-874c-383b1ad7648e" />
 
-
+##AI Useage
+Used AI to help me with the pinouts
 ## License
 
 This hardware design is open-source under the [MIT License](LICENSE).
