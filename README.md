@@ -22,6 +22,8 @@ A specialised 10 key (3×3 + 1) hot-swappable keyboard with Raspberry Pi micro-c
 
 ##Photos
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e0ee6d97-04dd-4d67-874c-383b1ad7648e" />
+## How To Install
+-plug in your product and drag the .uf2 file found in /firmware to it and it just works!
 
 ##AI Useage
 Used AI to assist with the pin outs
